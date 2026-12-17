@@ -1,0 +1,20 @@
+{
+  "name": "guardpost",
+  "package": "guardpost",
+  "version": "1.0.0",
+  "title": "مكتبة guardpost للغة APL",
+  "description": "مكتبة guardpost للغة APL. كلمات عربية للغة APL تلف حزمة guardpost.",
+  "entry": "guardpost_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "guardpost"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "guardpost"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-guardpost"
+}
